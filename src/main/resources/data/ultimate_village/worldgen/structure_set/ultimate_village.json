@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 202602061,
+    "separation": 128,
+    "spacing": 256
+  },
+  "structures": [
+    {
+      "structure": "ultimate_village:ultimate_village",
+      "weight": 1
+    }
+  ]
+}

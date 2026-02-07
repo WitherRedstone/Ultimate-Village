@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:heart_of_the_sea"
+    },
+    "B": {
+      "tag": "c:ingots/netherite"
+    },
+    "C": {
+      "tag": "c:gems/quartz"
+    },
+    "D": {
+      "tag": "c:gems/amethyst"
+    },
+    "E": {
+      "item": "minecraft:honeycomb"
+    },
+    "F": {
+      "item": "minecraft:echo_shard"
+    }
+  },
+  "pattern": [
+    "BEB",
+    "CAD",
+    "BFB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ultimate_village:trail_seeking"
+  }
+}

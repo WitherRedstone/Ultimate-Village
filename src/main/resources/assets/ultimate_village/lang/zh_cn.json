@@ -1,0 +1,17 @@
+{
+  "itemGroup.ultimate_village_tab": "终极村庄",
+
+  "item.ultimate_village.trail_seeking": "寻迹罗盘",
+
+  "trail_seeking.tooltip.use": "§6右键：查找[终极村庄]结构",
+  "trail_seeking.tooltip.shift_use": "§bShift+右键：清除坐标",
+  "trail_seeking.tooltip.has_coordinates": "§8按住 [§r§7Shift§r§8] 查看坐标§r",
+  "trail_seeking.tooltip.recorded_coordinates": "§e已记录的村庄坐标：",
+  "trail_seeking.tooltip.coordinate_format": "[%d, ~, %d]",
+  "trail_seeking.message.cooldown": "§c冷却中！",
+  "trail_seeking.message.cleared": "§a已清除坐标！",
+  "trail_seeking.message.searching": "搜索村庄中...",
+  "trail_seeking.message.not_found": "§c未找到村庄！",
+  "trail_seeking.message.found": "§d村庄坐标: §f[%d, ~, %d] (%s格)",
+  "trail_seeking.message.found.distance": "%.1f"
+}

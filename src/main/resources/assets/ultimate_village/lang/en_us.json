@@ -1,0 +1,17 @@
+{
+  "itemGroup.ultimate_village_tab": "Ultimate Village",
+
+  "item.ultimate_village.trail_seeking": "Trail Seeking",
+
+  "trail_seeking.tooltip.use": "§6Right-click: Find [Super Village] structure",
+  "trail_seeking.tooltip.shift_use": "§bShift+Right-click: Clear coordinates",
+  "trail_seeking.tooltip.has_coordinates": "§8Hold [§r§7Shift§r§8] for details§r",
+  "trail_seeking.tooltip.recorded_coordinates": "§eRecorded Village Coordinates:",
+  "trail_seeking.tooltip.coordinate_format": "[%d, ~, %d]",
+  "trail_seeking.message.cooldown": "§cCooldown!",
+  "trail_seeking.message.cleared": "§aCoordinates cleared!",
+  "trail_seeking.message.searching": "Searching for village...",
+  "trail_seeking.message.not_found": "§cNo village found!",
+  "trail_seeking.message.found": "§dVillage Coordinates: §f[%d, ~, %d] (%s blocks)",
+  "trail_seeking.message.found.distance": "%.1f"
+}
